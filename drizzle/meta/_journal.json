@@ -1,0 +1,27 @@
+{
+	"version": "7",
+	"dialect": "postgresql",
+	"entries": [
+		{
+			"idx": 0,
+			"version": "7",
+			"when": 1776412997627,
+			"tag": "0000_solid_tusk",
+			"breakpoints": true
+		},
+		{
+			"idx": 1,
+			"version": "7",
+			"when": 1776583738446,
+			"tag": "0001_massive_blink",
+			"breakpoints": true
+		},
+		{
+			"idx": 2,
+			"version": "7",
+			"when": 1776593536678,
+			"tag": "0002_zippy_marrow",
+			"breakpoints": true
+		}
+	]
+}
